@@ -20,8 +20,8 @@ B.S. · Hefei University of Technology (合肥工业大学)
 ### Technical focus
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,spring,mysql,redis,kafka&amp;theme=dark">
-  <img height="34" src="https://skillicons.dev/icons?i=java,python,spring,mysql,redis,kafka&amp;theme=light" alt="Java, Python, Spring, MySQL, Redis and Kafka">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Cspring%2Cmysql%2Credis%2Ckafka&amp;theme=dark">
+  <img height="34" src="https://skillicons.dev/icons?i=java%2Cpython%2Cspring%2Cmysql%2Credis%2Ckafka&amp;theme=light" alt="Java, Python, Spring, MySQL, Redis and Kafka">
 </picture>
 
 - **Backend** · Java, Python, Spring Boot, MySQL, Redis, Kafka
