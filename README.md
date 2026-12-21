@@ -4,9 +4,14 @@
 M.S. in Computer Technology · Northeastern University (东北大学) · 2024–2027<br>
 B.S. · Hefei University of Technology (合肥工业大学)
 
+**Currently** · Interning at an embodied AI startup, working on pi1 and Runtime.
+
 ### Featured project
 
 **[sspOffer Interview Assistant](https://github.com/alvinxx1123/sspOffer-interview-assistant)**
+
+[![GitHub stars](https://img.shields.io/github/stars/alvinxx1123/sspOffer-interview-assistant?style=flat&label=Stars&labelColor=30363d&color=2563eb)](https://github.com/alvinxx1123/sspOffer-interview-assistant/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/alvinxx1123/sspOffer-interview-assistant?style=flat&label=Forks&labelColor=30363d&color=57606a)](https://github.com/alvinxx1123/sspOffer-interview-assistant/forks)
 
 面向互联网后端求职的 AI 面试助手，支持面经检索、基于 RAG 的模拟面试与追问、面试复盘和在线算法练习。
 
@@ -14,7 +19,12 @@ B.S. · Hefei University of Technology (合肥工业大学)
 
 ### Technical focus
 
-- **Backend** · Java, Spring Boot, MySQL, Redis, Kafka
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,spring,mysql,redis,kafka&amp;theme=dark">
+  <img height="34" src="https://skillicons.dev/icons?i=java,python,spring,mysql,redis,kafka&amp;theme=light" alt="Java, Python, Spring, MySQL, Redis and Kafka">
+</picture>
+
+- **Backend** · Java, Python, Spring Boot, MySQL, Redis, Kafka
 - **AI agents** · Multi-agent workflows, RAG, tool calling
 - **Research interests** · IoT telemetry and federated learning
 
