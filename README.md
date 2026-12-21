@@ -36,7 +36,7 @@
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,react,electron,docker,git,linux&theme=light&perline=10" alt="Tech Stack" />
 </p>
 
-- **Backend**: `Java` · `Spring Boot` · `Spring Cloud` · `MySQL` · `Redis` · `Caffeine` · `Kafka` · `Netty`
+- **Backend**: `Java` · `Python`· `Spring Boot` · `Spring Cloud` · `MySQL` · `Redis` · `Caffeine` · `Kafka` · `Netty`
 - **AI / Agent**: `AgentScope 2.0 Java` · `LangChain4j` · `LangGraph` · `Spring AI` · `Langfuse` · `RAG` · `MCP` · `Function Calling`
 
 <p>
