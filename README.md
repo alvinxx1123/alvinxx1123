@@ -1,6 +1,6 @@
 ## Hi, I'm Alvin
 
-**Java Backend & AI Agent Engineer**<br>
+**Backend & AI Agent Engineer**<br>
 M.S. in Computer Technology · Northeastern University (东北大学) · 2024–2027<br>
 B.S. · Hefei University of Technology (合肥工业大学)
 
